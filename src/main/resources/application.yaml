@@ -24,5 +24,5 @@ eureka:
       defaultZone: http://localhost:8761/eureka/
 
 razorpay:
-  key-id: rzp_test_fakeKey12345  #Payment will not work
-  key-secret: fakeSecretKey67890
+  key-id: rzp_test_HX8no9EuxOuyNG  #Payment will not work
+  key-secret: hienLRPfqg9lPk68edwzRLY2

@@ -1,7 +1,7 @@
 package com.tcs.ecom.paymentservice.dto;
 
 public enum PaymentStatus {
-	CREATED, SUCCESS, FAILED, REFUNDED;
+	CREATED, SUCCESS, FAILED, CANCELLED,REFUNDED;
 
 	public boolean canTransitionTo(PaymentStatus next) {
 		return switch (this) {
